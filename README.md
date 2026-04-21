@@ -1,2 +1,2 @@
-# Glyco-Smart
+# diabetic
 is an app web for the diabetic person 
